@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ultimate</title>
+<meta name="description" content="Cast lightning, fire, ice or the void with your bare hands, through your camera.">
+<meta property="og:title" content="Ultimate">
+<meta property="og:description" content="Cast lightning, fire, ice or the void with your bare hands, through your camera.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M19 1 6 18h8l-3 13 15-19h-9z' fill='%237a55ff'/></svg>">
+<link rel="stylesheet" href="vendor/dela-gothic-one/index.css">
+<link rel="stylesheet" href="vendor/zen-kaku-gothic-new/500.css">
+<link rel="stylesheet" href="vendor/zen-kaku-gothic-new/700.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-screen="intro">
+<canvas id="stage" aria-label="Live view with elemental effects"></canvas>
+
+<main id="intro">
+  <h1>Ultimate</h1>
+  <p class="lede">Call lightning, fire, ice or the void with your bare hands. Or do the one you practised in your bedroom as a kid. Yes, it fires. Shouting helps.</p>
+  <div class="actions">
+    <button id="camera" class="primary">Turn on camera</button>
+    <button id="mouse">Play without camera</button>
+  </div>
+  <p id="error" role="alert" hidden></p>
+  <p class="note">Sound on. Your video and voice never leave this device.</p>
+  <p class="note"><label><input type="checkbox" id="mic" checked> Shout to power up</label> <span>Uses your mic. Your voice ends up in your clips.</span></p>
+  <p class="note"><label><input type="checkbox" id="soft"> Softer flashes</label> <span>This has bright, flashing lights.</span></p>
+</main>
+
+<nav id="elements" aria-label="Element">
+  <button data-el="lightning"><b>Lightning</b><span>Open palm</span></button>
+  <button data-el="fire"><b>Fire</b><span>One finger up</span></button>
+  <button data-el="ice"><b>Ice</b><span>Two fingers up</span></button>
+  <button data-el="void"><b>Void</b><span>Pinch</span></button>
+  <button data-el="kame"><b>Kamehameha</b><span>Cup both hands together</span></button>
+  <button data-el="rasengan"><b>Rasengan</b><span>Index and pinky up</span></button>
+  <button data-el="shrine"><b>Shrine</b><span>Three fingers up</span></button>
+  <button data-el="spirit"><b>Spirit Bomb</b><span>Both hands above your head</span></button>
+  <button data-el="saiyan"><b>Super Saiyan</b><span>Clench both fists</span></button>
+</nav>
+<div id="modes">
+  <button id="wish">Wish <span>pinky up</span></button>
+  <button id="versus" aria-pressed="false">Two players</button>
+  <button id="shape" aria-pressed="false">Vertical</button>
+</div>
+<p id="prompt" aria-live="polite"></p>
+<div id="after" hidden>
+  <a id="save" download="ultimate.webm">Save clip</a>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

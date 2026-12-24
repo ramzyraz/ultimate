@@ -1,0 +1,24 @@
+{
+  "name": "ultimate",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node build.mjs && node server.mjs"
+  },
+  "dependencies": {
+    "@fontsource/dela-gothic-one": "^5.3.1",
+    "@fontsource/zen-kaku-gothic-new": "^5.3.2",
+    "@mediapipe/tasks-vision": "^1.5.0"
+  },
+  "description": "Cast anime ultimates with your bare hands, through your webcam.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ramzyraz/ultimate.git"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
